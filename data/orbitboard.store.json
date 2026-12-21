@@ -1,0 +1,649 @@
+{
+  "version": 1,
+  "workspaces": [
+    {
+      "id": "ws_helios",
+      "name": "Helios Labs",
+      "slug": "helios-labs",
+      "createdAt": "2026-11-21T13:24:54.714Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_maya",
+      "name": "Maya Chen",
+      "email": "maya@helioslabs.io",
+      "passwordHash": "",
+      "role": "owner",
+      "title": "Staff Product Lead",
+      "avatarUrl": "/src/assets/images/avatar_maya_1797859199691.jpg",
+      "createdAt": "2026-11-21T13:24:54.714Z"
+    },
+    {
+      "id": "usr_devon",
+      "name": "Devon Brooks",
+      "email": "devon@helioslabs.io",
+      "passwordHash": "",
+      "role": "admin",
+      "title": "Principal Systems Engineer",
+      "avatarUrl": "/src/assets/images/avatar_devon_1797859197853.jpg",
+      "createdAt": "2026-11-23T05:24:54.714Z"
+    },
+    {
+      "id": "usr_priya",
+      "name": "Priya Patel",
+      "email": "priya@helioslabs.io",
+      "passwordHash": "",
+      "role": "member",
+      "title": "Design Director",
+      "avatarUrl": "/src/assets/images/avatar_priya_1797859197948.jpg",
+      "createdAt": "2026-11-25T17:24:54.714Z"
+    },
+    {
+      "id": "usr_tomas",
+      "name": "Tomas Lindqvist",
+      "email": "tomas@helioslabs.io",
+      "passwordHash": "",
+      "role": "member",
+      "title": "Infrastructure Engineer",
+      "avatarUrl": "/src/assets/images/avatar_tomas_1797859198025.jpg",
+      "createdAt": "2026-11-29T01:24:54.714Z"
+    }
+  ],
+  "sessions": [],
+  "projects": [
+    {
+      "id": "prj_orbit",
+      "workspaceId": "ws_helios",
+      "key": "ORB",
+      "name": "OrbitBoard Platform",
+      "description": "Spatial 3D Kanban command center, War Room overview, and collaborative task drawer.",
+      "leadId": "usr_maya",
+      "createdAt": "2026-12-01T13:24:54.714Z"
+    },
+    {
+      "id": "prj_relay",
+      "workspaceId": "ws_helios",
+      "key": "RLY",
+      "name": "Edge Relay Core",
+      "description": "Real-time WebSocket fan-out cluster, presence synchronization, and regional failover.",
+      "leadId": "usr_tomas",
+      "createdAt": "2026-12-06T13:24:54.714Z"
+    }
+  ],
+  "projectMembers": [
+    {
+      "id": "pm_1",
+      "projectId": "prj_orbit",
+      "userId": "usr_maya",
+      "role": "owner",
+      "addedAt": "2026-12-01T13:24:54.714Z"
+    },
+    {
+      "id": "pm_2",
+      "projectId": "prj_orbit",
+      "userId": "usr_devon",
+      "role": "admin",
+      "addedAt": "2026-12-02T09:24:54.714Z"
+    },
+    {
+      "id": "pm_3",
+      "projectId": "prj_orbit",
+      "userId": "usr_priya",
+      "role": "editor",
+      "addedAt": "2026-12-04T01:24:54.714Z"
+    },
+    {
+      "id": "pm_4",
+      "projectId": "prj_orbit",
+      "userId": "usr_tomas",
+      "role": "editor",
+      "addedAt": "2026-12-04T21:24:54.714Z"
+    },
+    {
+      "id": "pm_5",
+      "projectId": "prj_relay",
+      "userId": "usr_tomas",
+      "role": "owner",
+      "addedAt": "2026-12-06T13:24:54.714Z"
+    },
+    {
+      "id": "pm_6",
+      "projectId": "prj_relay",
+      "userId": "usr_devon",
+      "role": "admin",
+      "addedAt": "2026-12-07T09:24:54.714Z"
+    },
+    {
+      "id": "pm_7",
+      "projectId": "prj_relay",
+      "userId": "usr_maya",
+      "role": "viewer",
+      "addedAt": "2026-12-08T05:24:54.714Z"
+    }
+  ],
+  "columns": [
+    {
+      "id": "col_orb_backlog",
+      "projectId": "prj_orbit",
+      "title": "Backlog",
+      "position": 0,
+      "wipLimit": null,
+      "category": "backlog"
+    },
+    {
+      "id": "col_orb_todo",
+      "projectId": "prj_orbit",
+      "title": "Ready",
+      "position": 1,
+      "wipLimit": 6,
+      "category": "todo"
+    },
+    {
+      "id": "col_orb_progress",
+      "projectId": "prj_orbit",
+      "title": "In Progress",
+      "position": 2,
+      "wipLimit": 4,
+      "category": "in_progress"
+    },
+    {
+      "id": "col_orb_review",
+      "projectId": "prj_orbit",
+      "title": "In Review",
+      "position": 3,
+      "wipLimit": 3,
+      "category": "review"
+    },
+    {
+      "id": "col_orb_done",
+      "projectId": "prj_orbit",
+      "title": "Shipped",
+      "position": 4,
+      "wipLimit": null,
+      "category": "done"
+    },
+    {
+      "id": "col_rly_todo",
+      "projectId": "prj_relay",
+      "title": "Queued",
+      "position": 0,
+      "wipLimit": null,
+      "category": "todo"
+    },
+    {
+      "id": "col_rly_progress",
+      "projectId": "prj_relay",
+      "title": "Building",
+      "position": 1,
+      "wipLimit": 3,
+      "category": "in_progress"
+    },
+    {
+      "id": "col_rly_review",
+      "projectId": "prj_relay",
+      "title": "Verification",
+      "position": 2,
+      "wipLimit": 3,
+      "category": "review"
+    },
+    {
+      "id": "col_rly_done",
+      "projectId": "prj_relay",
+      "title": "Deployed",
+      "position": 3,
+      "wipLimit": null,
+      "category": "done"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "tsk_orb_101",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_progress",
+      "key": "ORB-101",
+      "title": "Tune 3D column perspective tilt and drop physics",
+      "description": "Refine rotateY tilt curve when dragging cards across columns so spatial depth remains calm and readable on 1440px and ultrawide displays. Respect prefers-reduced-motion automatically.",
+      "priority": "high",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_priya",
+      "reporterId": "usr_maya",
+      "labels": [
+        "Spatial UI",
+        "Frontend"
+      ],
+      "startDate": "2026-12-17",
+      "dueDate": "2026-12-23",
+      "position": 0,
+      "createdAt": "2026-12-17T13:24:54.714Z",
+      "updatedAt": "2026-12-21T10:24:54.714Z"
+    },
+    {
+      "id": "tsk_orb_102",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_progress",
+      "key": "ORB-102",
+      "title": "Resolve WebSocket reconnect race on duplicate task moves",
+      "description": "Clients reconnecting during rapid drags occasionally receive stale position payloads. Apply idempotent sequence checks and reconcile snapshots on socket reopen.",
+      "priority": "urgent",
+      "isBlocked": true,
+      "blockerReason": "Awaiting load-test replay capture from Edge Relay staging cluster.",
+      "assigneeId": "usr_devon",
+      "reporterId": "usr_tomas",
+      "labels": [
+        "Realtime",
+        "Backend"
+      ],
+      "startDate": "2026-12-15",
+      "dueDate": "2026-12-22",
+      "position": 1,
+      "createdAt": "2026-12-16T13:24:54.714Z",
+      "updatedAt": "2026-12-21T12:24:54.714Z"
+    },
+    {
+      "id": "tsk_orb_103",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_review",
+      "key": "ORB-103",
+      "title": "Spotlight command palette keyboard navigation",
+      "description": "Verify Cmd/Ctrl+K focus trapping, instant filtering across tasks, projects, and team members, and jump-to-task drawer opening.",
+      "priority": "medium",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_maya",
+      "reporterId": "usr_priya",
+      "labels": [
+        "UX",
+        "Search"
+      ],
+      "startDate": "2026-12-18",
+      "dueDate": "2026-12-24",
+      "position": 0,
+      "createdAt": "2026-12-18T13:24:54.714Z",
+      "updatedAt": "2026-12-21T08:24:54.714Z"
+    },
+    {
+      "id": "tsk_orb_104",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_todo",
+      "key": "ORB-104",
+      "title": "Add timeline milestone markers and overdue indicators",
+      "description": "Surface sprint boundary lines and clear text + icon indicators for blocked or overdue tasks inside the horizontal timeline view.",
+      "priority": "high",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_priya",
+      "reporterId": "usr_maya",
+      "labels": [
+        "Timeline",
+        "Design"
+      ],
+      "startDate": "2026-12-22",
+      "dueDate": "2026-12-28",
+      "position": 0,
+      "createdAt": "2026-12-19T01:24:54.714Z",
+      "updatedAt": "2026-12-20T19:24:54.714Z"
+    },
+    {
+      "id": "tsk_orb_105",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_todo",
+      "key": "ORB-105",
+      "title": "Harden role-based permissions for member invitations",
+      "description": "Ensure only project owners and admins can invite collaborators or mutate member role assignments while preserving viewer read-only safety.",
+      "priority": "urgent",
+      "isBlocked": true,
+      "blockerReason": "Pending security review on guest session upgrade path.",
+      "assigneeId": "usr_devon",
+      "reporterId": "usr_maya",
+      "labels": [
+        "Security",
+        "Auth"
+      ],
+      "startDate": "2026-12-21",
+      "dueDate": "2026-12-25",
+      "position": 1,
+      "createdAt": "2026-12-19T13:24:54.715Z",
+      "updatedAt": "2026-12-21T07:24:54.715Z"
+    },
+    {
+      "id": "tsk_orb_106",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_backlog",
+      "key": "ORB-106",
+      "title": "Bulk archive shipped cards older than 90 days",
+      "description": "Add a workspace maintenance action that moves completed tasks into an archived partition while keeping audit history searchable.",
+      "priority": "low",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": null,
+      "reporterId": "usr_maya",
+      "labels": [
+        "Operations"
+      ],
+      "startDate": "2026-12-30",
+      "dueDate": "2027-01-06",
+      "position": 0,
+      "createdAt": "2026-12-15T17:24:54.715Z",
+      "updatedAt": "2026-12-17T09:24:54.715Z"
+    },
+    {
+      "id": "tsk_orb_107",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_backlog",
+      "key": "ORB-107",
+      "title": "Export sprint snapshot as structured JSON and CSV",
+      "description": "Provide project leads with a one-click export of active tasks, assignees, priorities, and blocker status for executive reviews.",
+      "priority": "medium",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_tomas",
+      "reporterId": "usr_maya",
+      "labels": [
+        "Data",
+        "Backend"
+      ],
+      "startDate": "2026-12-27",
+      "dueDate": "2027-01-02",
+      "position": 1,
+      "createdAt": "2026-12-16T23:24:54.715Z",
+      "updatedAt": "2026-12-19T19:24:54.715Z"
+    },
+    {
+      "id": "tsk_orb_108",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_done",
+      "key": "ORB-108",
+      "title": "Threaded task comments with activity audit trail",
+      "description": "Delivered nested reply threads inside the task detail drawer paired with chronological state-change logs.",
+      "priority": "high",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_devon",
+      "reporterId": "usr_maya",
+      "labels": [
+        "Collaboration"
+      ],
+      "startDate": "2026-12-10",
+      "dueDate": "2026-12-18",
+      "position": 0,
+      "createdAt": "2026-12-11T13:24:54.715Z",
+      "updatedAt": "2026-12-20T13:24:54.715Z"
+    },
+    {
+      "id": "tsk_orb_109",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_done",
+      "key": "ORB-109",
+      "title": "Dark obsidian design tokens and tabular numerals",
+      "description": "Standardized slate surface elevation, Plus Jakarta Sans display hierarchy, and JetBrains Mono alignment across keys and timestamps.",
+      "priority": "medium",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_priya",
+      "reporterId": "usr_priya",
+      "labels": [
+        "Design System"
+      ],
+      "startDate": "2026-12-08",
+      "dueDate": "2026-12-16",
+      "position": 1,
+      "createdAt": "2026-12-09T11:24:54.715Z",
+      "updatedAt": "2026-12-20T01:24:54.715Z"
+    },
+    {
+      "id": "tsk_orb_110",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_review",
+      "key": "ORB-110",
+      "title": "War Room isometric depth overview interactions",
+      "description": "Render live column elevation planes with blocker highlights and direct jump-to-column focus scrolling.",
+      "priority": "high",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_maya",
+      "reporterId": "usr_priya",
+      "labels": [
+        "War Room",
+        "Spatial UI"
+      ],
+      "startDate": "2026-12-19",
+      "dueDate": "2026-12-23",
+      "position": 1,
+      "createdAt": "2026-12-19T09:24:54.715Z",
+      "updatedAt": "2026-12-21T11:24:54.715Z"
+    },
+    {
+      "id": "tsk_orb_111",
+      "projectId": "prj_orbit",
+      "columnId": "col_orb_todo",
+      "key": "ORB-111",
+      "title": "Automated PostgreSQL migration verification hook",
+      "description": "Add a lightweight CI verification step that checks 001_init.sql and seed.sql apply cleanly on fresh PostgreSQL 16 containers.",
+      "priority": "medium",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_tomas",
+      "reporterId": "usr_devon",
+      "labels": [
+        "Database",
+        "Infra"
+      ],
+      "startDate": "2026-12-23",
+      "dueDate": "2026-12-29",
+      "position": 2,
+      "createdAt": "2026-12-19T17:24:54.715Z",
+      "updatedAt": "2026-12-21T01:24:54.715Z"
+    },
+    {
+      "id": "tsk_rly_201",
+      "projectId": "prj_relay",
+      "columnId": "col_rly_progress",
+      "key": "RLY-201",
+      "title": "Benchmark fan-out latency across 10k active rooms",
+      "description": "Measure p95 and p99 message broadcast times under bursty task-move traffic and tune batch flushing intervals.",
+      "priority": "urgent",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_tomas",
+      "reporterId": "usr_tomas",
+      "labels": [
+        "Performance",
+        "Infra"
+      ],
+      "startDate": "2026-12-16",
+      "dueDate": "2026-12-23",
+      "position": 0,
+      "createdAt": "2026-12-16T03:24:54.715Z",
+      "updatedAt": "2026-12-21T09:24:54.715Z"
+    },
+    {
+      "id": "tsk_rly_202",
+      "projectId": "prj_relay",
+      "columnId": "col_rly_review",
+      "key": "RLY-202",
+      "title": "Graceful polling fallback when proxy blocks upgrades",
+      "description": "Detect repeated WebSocket upgrade failures and transition clients cleanly to lightweight 8-second delta sync without duplicate events.",
+      "priority": "high",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_devon",
+      "reporterId": "usr_tomas",
+      "labels": [
+        "Realtime",
+        "Resilience"
+      ],
+      "startDate": "2026-12-18",
+      "dueDate": "2026-12-22",
+      "position": 0,
+      "createdAt": "2026-12-17T21:24:54.715Z",
+      "updatedAt": "2026-12-21T06:24:54.715Z"
+    },
+    {
+      "id": "tsk_rly_203",
+      "projectId": "prj_relay",
+      "columnId": "col_rly_todo",
+      "key": "RLY-203",
+      "title": "Provision EU-North regional standby node",
+      "description": "Replicate session invalidation signals across US-West and EU-North relay shards with automatic DNS failover.",
+      "priority": "medium",
+      "isBlocked": true,
+      "blockerReason": "Waiting on regional TLS certificate rotation approval.",
+      "assigneeId": "usr_tomas",
+      "reporterId": "usr_devon",
+      "labels": [
+        "Security",
+        "Cloud"
+      ],
+      "startDate": "2026-12-24",
+      "dueDate": "2027-01-01",
+      "position": 0,
+      "createdAt": "2026-12-18T21:24:54.715Z",
+      "updatedAt": "2026-12-20T18:24:54.715Z"
+    },
+    {
+      "id": "tsk_rly_204",
+      "projectId": "prj_relay",
+      "columnId": "col_rly_done",
+      "key": "RLY-204",
+      "title": "Heartbeat ping/pong presence eviction",
+      "description": "Reap stale sockets after 30s missed heartbeat and emit room presence deltas to remaining collaborators.",
+      "priority": "high",
+      "isBlocked": false,
+      "blockerReason": "",
+      "assigneeId": "usr_devon",
+      "reporterId": "usr_tomas",
+      "labels": [
+        "Presence"
+      ],
+      "startDate": "2026-12-12",
+      "dueDate": "2026-12-19",
+      "position": 0,
+      "createdAt": "2026-12-12T19:24:54.715Z",
+      "updatedAt": "2026-12-20T07:24:54.715Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt_1",
+      "taskId": "tsk_orb_102",
+      "authorId": "usr_devon",
+      "parentId": null,
+      "body": "Captured a repro when dragging across three columns while dropping the socket mid-flight. The server position wins, so I am tightening client reconciliation.",
+      "createdAt": "2026-12-21T05:24:54.715Z"
+    },
+    {
+      "id": "cmt_2",
+      "taskId": "tsk_orb_102",
+      "authorId": "usr_tomas",
+      "parentId": "cmt_1",
+      "body": "Edge Relay staging trace is running now. I will attach the replay log here once the 15-minute window completes.",
+      "createdAt": "2026-12-21T07:24:54.715Z"
+    },
+    {
+      "id": "cmt_3",
+      "taskId": "tsk_orb_102",
+      "authorId": "usr_maya",
+      "parentId": "cmt_1",
+      "body": "Thanks both — flagged this as urgent blocker in the War Room so we clear it before Friday review.",
+      "createdAt": "2026-12-21T09:24:54.715Z"
+    },
+    {
+      "id": "cmt_4",
+      "taskId": "tsk_orb_101",
+      "authorId": "usr_priya",
+      "parentId": null,
+      "body": "Capped the column tilt at 4 degrees rotateY and kept translateZ subtle so card copy stays razor-sharp during hover and drop.",
+      "createdAt": "2026-12-21T08:24:54.715Z"
+    },
+    {
+      "id": "cmt_5",
+      "taskId": "tsk_orb_110",
+      "authorId": "usr_maya",
+      "parentId": null,
+      "body": "War Room isometric planes now highlight blocked tasks in crimson with an explicit blocker count badge so risk pops immediately.",
+      "createdAt": "2026-12-21T11:24:54.715Z"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "att_1",
+      "taskId": "tsk_orb_101",
+      "uploadedById": "usr_priya",
+      "title": "Spatial Elevation & Depth Spec",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/perspective",
+      "kind": "spec",
+      "createdAt": "2026-12-20T17:24:54.715Z"
+    },
+    {
+      "id": "att_2",
+      "taskId": "tsk_orb_102",
+      "uploadedById": "usr_devon",
+      "title": "WebSocket Event Protocol Notes",
+      "url": "https://datatracker.ietf.org/doc/html/rfc6455",
+      "kind": "doc",
+      "createdAt": "2026-12-20T23:24:54.715Z"
+    },
+    {
+      "id": "att_3",
+      "taskId": "tsk_orb_103",
+      "uploadedById": "usr_maya",
+      "title": "Keyboard Shortcut Accessibility Checklist",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+      "kind": "design",
+      "createdAt": "2026-12-21T02:24:54.715Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "act_1",
+      "projectId": "prj_orbit",
+      "taskId": "tsk_orb_102",
+      "actorId": "usr_devon",
+      "action": "task:blocked",
+      "summary": "marked ORB-102 as blocked awaiting staging trace",
+      "createdAt": "2026-12-21T12:24:54.715Z"
+    },
+    {
+      "id": "act_2",
+      "projectId": "prj_orbit",
+      "taskId": "tsk_orb_110",
+      "actorId": "usr_maya",
+      "action": "task:moved",
+      "summary": "moved ORB-110 from In Progress to In Review",
+      "createdAt": "2026-12-21T11:24:54.715Z"
+    },
+    {
+      "id": "act_3",
+      "projectId": "prj_orbit",
+      "taskId": "tsk_orb_101",
+      "actorId": "usr_priya",
+      "action": "comment:created",
+      "summary": "commented on ORB-101 about tilt damping curves",
+      "createdAt": "2026-12-21T08:24:54.715Z"
+    },
+    {
+      "id": "act_4",
+      "projectId": "prj_orbit",
+      "taskId": "tsk_orb_108",
+      "actorId": "usr_devon",
+      "action": "task:moved",
+      "summary": "shipped ORB-108 to Shipped",
+      "createdAt": "2026-12-20T13:24:54.715Z"
+    },
+    {
+      "id": "act_5",
+      "projectId": "prj_relay",
+      "taskId": "tsk_rly_201",
+      "actorId": "usr_tomas",
+      "action": "task:created",
+      "summary": "created RLY-201 in Building",
+      "createdAt": "2026-12-16T03:24:54.715Z"
+    }
+  ],
+  "taskCounters": {
+    "prj_orbit": 111,
+    "prj_relay": 204
+  }
+}

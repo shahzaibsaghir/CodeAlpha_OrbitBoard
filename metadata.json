@@ -1,0 +1,6 @@
+{
+  "name": "OrbitBoard",
+  "description": "Collaborative dark command-center project management platform with 3D spatial Kanban boards, War Room depth overview, spotlight search, and real-time WebSocket sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
